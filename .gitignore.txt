@@ -1,0 +1,7 @@
+/target
+.idea/
+*.log
+*.iml
+test-output/
+node_modules/
+.env
